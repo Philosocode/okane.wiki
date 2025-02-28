@@ -1,5 +1,4 @@
-### What
-Instructions for how to get the app up and running.
+This page contains instructions for how to get the app up and running locally for development.
 
 
 ### Download and install tools
