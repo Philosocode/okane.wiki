@@ -125,6 +125,29 @@ SyslogIdentifier=okane-api
 # state when the system will accept logins).
 WantedBy=multi-user.target
 ```
+- if you compiled Postgres from source, you may also want to add a `systemd` file to automatically start Postgres:
+```conf
+[Unit]
+Description=PostgreSQL database server
+Documentation=man:postgres(1)
+
+[Service]
+Type=simple
+User=postgres
+ExecStart=/usr/local/pgsql/bin/postgres -D /usr/local/pgsql/data
+ExecReload=/bin/kill -HUP $MAINPID
+ExecStop=/usr/local/pgsql/bin/pg_ctl stop -D /usr/local/pgsql/data
+KillMode=mixed
+KillSignal=SIGINT
+RuntimeDirectory=postgresql
+Restart=on-failure
+RestartSec=60
+SyskogIdentifier=postgresql
+
+[Install]
+WantedBy=multi-user.target
+```
+
 
 ### Check if the app is running
 - visit the site. It should be up-and-running now!
