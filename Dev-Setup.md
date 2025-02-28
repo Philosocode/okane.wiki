@@ -1,4 +1,3 @@
-# Dev setup
 ### What
 Instructions for how to get the app up and running.
 
