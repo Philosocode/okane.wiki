@@ -1,4 +1,4 @@
-This page goes into Okane's authentication and authorization. Credit: This implementation was heavily inspired by https://jasonwatmore.com/net-6-jwt-authentication-with-refresh-tokens-tutorial-with-example-api. Note that there are some differences in Okane's implementation, like the use `UserManager` to create / authenticate users.
+This page goes into Okane's authentication and authorization. Credit: This implementation was heavily inspired by https://jasonwatmore.com/net-6-jwt-authentication-with-refresh-tokens-tutorial-with-example-api. Note that there are some differences in Okane's implementation, like the use of `UserManager` to create and authenticate users.
 
 
 ## Tokens
