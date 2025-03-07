@@ -28,3 +28,7 @@ FROM "FinanceRecords";
 ```
 
 Instead, EF Core should've been set up to use a snake_case naming convention.
+
+
+## Automatically sort & group imports
+Up until now, I've been manually sorting and grouping imports. Instead, I should've found a way / tool to automatically handle this (e.g. on save).
