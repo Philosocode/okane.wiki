@@ -58,3 +58,15 @@ From the repo root:
 
 ### Aside: how do you view the website on a different device on the same network?
 - `make client/run-host`
+
+
+### Aside: how do you backup and restore the prod database locally?
+- Ensure the database is created locally
+- Connect to prod and dump the database
+```sh
+pg_dump --file okane.dump --format=custom --host localhost --dbname okane --username okane --password
+```
+- Restore the database locally
+```sh
+pg_restore --verbose --clean --no-acl --no-owner --host localhost --dbname okane okane.dump
+```
